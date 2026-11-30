@@ -28,7 +28,8 @@
       },
       "requires": {
         "partitionTableSha256": [
-          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4"
+          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4",
+          "431cc11c14adfb428e5045275b375355627eb96245a15eceb47b96a8a1ebe932"
         ],
         "appPartitionMinSize": 1835008
       }
@@ -55,7 +56,8 @@
       },
       "requires": {
         "partitionTableSha256": [
-          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4"
+          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4",
+          "431cc11c14adfb428e5045275b375355627eb96245a15eceb47b96a8a1ebe932"
         ],
         "appPartitionMinSize": 1835008
       }
@@ -82,7 +84,8 @@
       },
       "requires": {
         "partitionTableSha256": [
-          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4"
+          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4",
+          "431cc11c14adfb428e5045275b375355627eb96245a15eceb47b96a8a1ebe932"
         ],
         "appPartitionMinSize": 1835008
       }
@@ -109,7 +112,8 @@
       },
       "requires": {
         "partitionTableSha256": [
-          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4"
+          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4",
+          "431cc11c14adfb428e5045275b375355627eb96245a15eceb47b96a8a1ebe932"
         ],
         "appPartitionMinSize": 1835008
       }
@@ -136,7 +140,8 @@
       },
       "requires": {
         "partitionTableSha256": [
-          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4"
+          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4",
+          "431cc11c14adfb428e5045275b375355627eb96245a15eceb47b96a8a1ebe932"
         ],
         "appPartitionMinSize": 1835008
       }
@@ -163,7 +168,8 @@
       },
       "requires": {
         "partitionTableSha256": [
-          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4"
+          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4",
+          "431cc11c14adfb428e5045275b375355627eb96245a15eceb47b96a8a1ebe932"
         ],
         "appPartitionMinSize": 1966080
       }
@@ -190,7 +196,8 @@
       },
       "requires": {
         "partitionTableSha256": [
-          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4"
+          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4",
+          "431cc11c14adfb428e5045275b375355627eb96245a15eceb47b96a8a1ebe932"
         ],
         "appPartitionMinSize": 1966080
       }
@@ -217,7 +224,8 @@
       },
       "requires": {
         "partitionTableSha256": [
-          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4"
+          "e5a779ca692fe36f199ddba0a65e417d3693000e64b06b7b9155782fd685daf4",
+          "431cc11c14adfb428e5045275b375355627eb96245a15eceb47b96a8a1ebe932"
         ],
         "appPartitionMinSize": 1966080
       }
